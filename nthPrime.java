@@ -16,12 +16,12 @@ public class nthPrime
 	{
 		ArrayList<Integer> primes = new ArrayList<>();
 		ArrayList<Integer> actualPrimes = new ArrayList<>(0);
-		int count =0, nth = 10000000, i =2;
+		int count =0, nth = 10001, i =2;
 		primes.add(2);
 		long start = System.currentTimeMillis();
 
 		while(count<nth){
-			System.out.println(count);
+			System.out.print(count + ", ");
 			if(isPrime(i)){
 				++count;
 			}

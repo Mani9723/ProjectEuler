@@ -29,7 +29,7 @@ public class GridProduct
 	public static void main(String[] args)
 	{
 		long finalProduct = 0L;
-		String gridFile = "C:\\Users\\Home\\Desktop\\Grid.txt";
+		String gridFile = "grid.txt";
 
 		readFromFile(gridFile);
 		printMatrix(grid);
